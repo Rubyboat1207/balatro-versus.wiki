@@ -12,6 +12,6 @@ For this whole wiki, I will assume you are using the [official version of the se
   * You shouldn't need to remove the mod when playing normally (please report any issues)
 * When playing multiplayer the following changes are applied:
   * The highest amount of chips scored by anyone that isn't you is displayed under your chips
-  * Whoever has the highest chips at the end of a round is rewarded.
+  * Whoever has the highest chips at the end of a round is [rewarded](https://github.com/Rubyboat1207/balatro-versus/wiki/Rewards).
     * You don't need to wait for everyone to finish to continue to the next blind.
 * [Some new cards](https://github.com/Rubyboat1207/balatro-versus/wiki/Cards)
