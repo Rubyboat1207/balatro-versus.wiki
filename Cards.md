@@ -26,4 +26,4 @@ For all opponents every other card is flipped over for current hand.
 ### Ghoulish Imp
 ![imp](https://github.com/user-attachments/assets/d3f5c100-6f96-4f87-8fa4-eb0044eddb53)
 
-For each hand with a <rank> played, cause any player currently playing a blind to have a card force selected. Card changes every round.
+For each hand with a \<rank\> played, cause any player currently playing a blind to have a card force selected. Card changes every round.
